@@ -147,7 +147,7 @@ titanic-survival-prediction/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/aishwaryaprabhu-code/titanic-survival-prediction.git
    cd titanic-survival-prediction
    ```
 
