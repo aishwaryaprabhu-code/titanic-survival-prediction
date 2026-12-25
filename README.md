@@ -140,6 +140,7 @@ titanic-survival-prediction/
 │   └── Kaggle_score.png
 └── submissions/
     └── submission.csv
+```
 
 ## 🚀 How to Run
 
@@ -148,12 +149,14 @@ titanic-survival-prediction/
    ```bash
    git clone YOUR_GITHUB_REPOSITORY_URL
    cd titanic-survival-prediction
+   ```
 
-2.Install the dependencies
- 
-  ```bash
-  pip install -r requirements.txt
-   
+2. Install the dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
 3. Download the dataset from the [Kaggle Titanic Competition](https://www.kaggle.com/competitions/titanic).
 
 4. Open and run the notebook using Jupyter Notebook or Kaggle Notebooks.
