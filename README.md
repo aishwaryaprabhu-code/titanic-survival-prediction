@@ -2,13 +2,11 @@
 
 An End-to-End Machine Learning Classification Project
 
-"Python" (https://img.shields.io/badge/Python-3.x-blue?logo=python) "Pandas" (https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas) "Scikit-learn" (https://img.shields.io/badge/Scikit--learn-ML-orange?logo=scikitlearn) "Kaggle" (https://img.shields.io/badge/Kaggle-Competition-20BEFF?logo=kaggle)
-
 📌 Overview
 
-This project focuses on predicting whether a passenger survived the Titanic disaster using Machine Learning. Passenger information such as age, sex, passenger class, fare and family size was used to build classification models.
+This project predicts whether a passenger survived the Titanic disaster using machine learning. Passenger information such as age, sex, passenger class, fare, and family size was used to build classification models.
 
-The project covers the complete ML workflow, from data exploration and preprocessing to model evaluation and Kaggle submission.
+The project covers the complete machine learning workflow, from data exploration and preprocessing to model evaluation and Kaggle submission.
 
 🎯 Problem Statement
 
@@ -25,7 +23,7 @@ Dataset| Records| Purpose
 Training| 891| Model training and validation
 Test| 418| Final predictions
 
-The target variable is "Survived", available in the training dataset.
+The target variable is "Survived", which is available in the training dataset.
 
 🛠️ Technologies Used
 
@@ -52,9 +50,7 @@ The target variable is "Survived", available in the training dataset.
 Important observations:
 
 - Female passengers had a higher survival rate than male passengers.
-- First-class passengers had a higher survival rate than other classes.
-
-Visualizations
+- First-class passengers had a higher survival rate than passengers in other classes.
 
 Survival Distribution
 
@@ -72,7 +68,7 @@ Survival by Passenger Class
 
 - Numerical missing values were handled using median imputation.
 - Categorical missing values were handled using most-frequent imputation.
-- Categorical features were converted using One-Hot Encoding.
+- Categorical features were converted using one-hot encoding.
 - "ColumnTransformer" and Scikit-learn "Pipeline" were used to organize preprocessing and model training.
 
 🧠 Feature Engineering
@@ -80,7 +76,7 @@ Survival by Passenger Class
 Two additional features were created:
 
 Feature| Description
-"FamilySize"| Total family members travelling together
+"FamilySize"| Total number of family members travelling together
 "IsAlone"| Indicates whether a passenger was travelling alone
 
 "FamilySize = SibSp + Parch + 1"
@@ -116,7 +112,9 @@ Predictions| 418
 Submission Status| Complete
 Public Leaderboard Score| 0.77033
 
-"Kaggle Score" (results/kaggle_score.png)
+Kaggle Leaderboard Result
+
+"Kaggle Submission Score" (results/kaggle_score.png)
 
 "View Kaggle Competition" (https://www.kaggle.com/competitions/titanic)
 
@@ -140,32 +138,33 @@ titanic-survival-prediction/
 🚀 How to Run
 
 1. Clone this repository:
-   "git clone YOUR_GITHUB_REPOSITORY_URL"
-2. Install dependencies:
-   "pip install -r requirements.txt"
-3. Download the dataset from the Kaggle competition.
+   git clone YOUR_GITHUB_REPOSITORY_URL
+cd titanic-survival-prediction
+2. Install the dependencies:
+   pip install -r requirements.txt
+3. Download the dataset from the "Kaggle Titanic Competition" (https://www.kaggle.com/competitions/titanic).
 4. Open and run the notebook using Jupyter Notebook or Kaggle Notebooks.
 
 📚 Key Learnings
 
-- Understanding the complete Machine Learning workflow.
-- Performing EDA and data preprocessing.
-- Handling missing values and categorical features.
-- Creating meaningful features.
-- Building preprocessing pipelines.
-- Training and comparing classification models.
-- Evaluating models using multiple metrics.
-- Generating predictions for a Kaggle competition.
+- Understanding the complete machine learning workflow
+- Performing EDA and data preprocessing
+- Handling missing values and categorical features
+- Creating meaningful features
+- Building preprocessing pipelines
+- Training and comparing classification models
+- Evaluating models using multiple metrics
+- Generating predictions for a Kaggle competition
 
 🔮 Future Improvements
 
-- Experiment with additional classification algorithms.
-- Perform hyperparameter tuning.
-- Explore additional feature engineering techniques.
-- Improve model performance through further experimentation.
+- Experiment with additional classification algorithms
+- Perform hyperparameter tuning
+- Explore additional feature engineering techniques
+- Improve model performance through further experimentation
 
 ---
 
 Project Type: Binary Classification | Domain: Machine Learning | Platform: Kaggle
 
-Built as my first end-to-end Machine Learning project, focusing on understanding and implementing the complete workflow.
+Built as my first end-to-end machine learning project, focusing on understanding and implementing the complete workflow.
