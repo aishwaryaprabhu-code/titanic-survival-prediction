@@ -81,7 +81,6 @@ Two additional features were created:
 | `FamilySize` | Total number of family members travelling together |
 | `IsAlone`    | Indicates whether a passenger was travelling alone |
 
-```text
 FamilySize = SibSp + Parch + 1
 IsAlone    = 1 if FamilySize == 1, otherwise 0
 
@@ -125,7 +124,7 @@ The selected Logistic Regression model generated predictions for all 418 passeng
 
 ## 📁 Project Structure
 
-```text
+
 titanic-survival-prediction/
 ├── README.md
 ├── requirements.txt
