@@ -82,6 +82,7 @@ Two additional features were created:
 | `IsAlone`    | Indicates whether a passenger was travelling alone |
 
 FamilySize = SibSp + Parch + 1
+
 IsAlone    = 1 if FamilySize == 1, otherwise 0
 
 ## 🤖 Model Evaluation
@@ -124,7 +125,7 @@ The selected Logistic Regression model generated predictions for all 418 passeng
 
 ## 📁 Project Structure
 
-
+```text
 titanic-survival-prediction/
 ├── README.md
 ├── requirements.txt
@@ -149,8 +150,9 @@ titanic-survival-prediction/
    cd titanic-survival-prediction
 
 2.Install the dependencies
- '''bash
-   pip install -r requirements.txt
+ 
+  ```bash
+  pip install -r requirements.txt
    
 3. Download the dataset from the [Kaggle Titanic Competition](https://www.kaggle.com/competitions/titanic).
 
