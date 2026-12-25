@@ -1,44 +1,41 @@
-## Model Comparison
+# Model Comparison
 
-Models Evaluated
+We evaluated three models to predict Titanic passenger survival.
 
-Three approaches were evaluated for Titanic survival prediction.
+## Model Performance
 
-Model| Accuracy
-Baseline (Dummy Classifier)| 61.45%
-Logistic Regression| 80.45%
-Decision Tree| 78.77%
+| Model | Accuracy |
+|---|---:|
+| Baseline (Dummy Classifier) | 61.45% |
+| Logistic Regression | 80.45% |
+| Decision Tree | 78.77% |
 
-Evaluation Details
+## Evaluation
 
-1. Baseline Model
-
+### 1. Baseline Model
 - Model: Dummy Classifier
 - Strategy: Most frequent class
 - Accuracy: 61.45%
 
-This model provides a basic benchmark for comparison.
-
-2. Logistic Regression
-
+### 2. Logistic Regression
 - Accuracy: 80.45%
-- Survival (class 1) F1-score: 0.73
-- Survival (class 1) Recall: 0.68
+- Survival F1-score: 0.73
+- Survival Recall: 0.68
 
-3. Decision Tree
-
+### 3. Decision Tree
 - Accuracy: 78.77%
-- Survival (class 1) F1-score: 0.72
-- Survival (class 1) Recall: 0.72
+- Survival F1-score: 0.72
+- Survival Recall: 0.72
 
-Final Model Selection
+## Final Model Selection
 
-Logistic Regression was selected for generating the final test predictions because it achieved the highest validation accuracy and slightly better overall F1 performance.
+Logistic Regression was selected for final predictions because it achieved the highest validation accuracy and slightly better overall F1 performance.
 
-The Decision Tree had slightly higher recall for the survival class.
+Decision Tree achieved slightly higher recall for the survival class.
 
-Kaggle Submission
+## Kaggle Submission Results
 
-- Final model: Logistic Regression
-- Predictions generated: 418 passengers
-- Public leaderboard score: 0.77033
+- Selected Model: Logistic Regression
+- Predictions Generated: 418
+- Kaggle Public Score: 0.77033
+
